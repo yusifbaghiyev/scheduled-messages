@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ScheduledMessages/ScheduledMessages.csproj" />
+    <Project Path="src/ScheduledMessages.Api/ScheduledMessages.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ScheduledMessages.Tests/ScheduledMessages.Tests.csproj" />
+  </Folder>
+</Solution>
